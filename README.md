@@ -1,5 +1,3 @@
-# well-grounded-data-analyst-projects
-
 # The Well-Grounded Data Analyst — Practice Projects
 
 ## Overview

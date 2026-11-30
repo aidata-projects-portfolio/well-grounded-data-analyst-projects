@@ -56,6 +56,4 @@ The structure will evolve as projects are completed.
 
 ## Acknowledgments
 
-Project scenarios and datasets are based on *The Well-Grounded Data Analyst* by David Asboth, published by Manning Publications (2025).
-
-All analyses and implementations in this repository are my own unless explicitly noted otherwise.
+Project scenarios and datasets are drawn from The Well-Grounded Data Analyst by David Asboth. Each chapter includes my independent attempt and a separate notebook documenting my work through the author's examples.
